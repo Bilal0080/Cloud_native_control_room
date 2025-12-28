@@ -1,0 +1,7 @@
+{
+  "name": "Spec-Driven Task Engine",
+  "description": "An evolution of the traditional todo list, using Spec-Driven Development and Gemini AI to decompose complex goals into executable roadmaps.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
